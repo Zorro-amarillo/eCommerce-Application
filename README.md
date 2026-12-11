@@ -1,6 +1,34 @@
-# 🛍️ E-Commerce Application
+# 🛍️ E-Commerce Application - Team Project
 
-Modern online store built with cutting-edge frontend technologies for seamless shopping experiences.
+Modern online store built with TypeScript, Vite and CommerceTools API as part of the [RS School JavaScript/Front-end course](https://rs.school/courses/javascript).
+
+📋 [Task requirements](https://github.com/rolling-scopes-school/tasks/tree/master/tasks/eCommerce-Application)
+
+> ⚠️ **Note:**
+>
+> This is a **forked repository** from the original team project.
+>
+> **Original repository:** [Quoralis/eCommerce-Application](https://github.com/Quoralis/eCommerce-Application)
+
+---
+
+## 👥 Team
+
+- [Arseniy Krutoy](https://github.com/1Arseniy) (team lead),
+- [Stanislav Tsibulskii](https://github.com/Quoralis) (developer),
+- [Yana Malakhova](https://github.com/Zorro-amarillo) (developer).
+
+---
+
+## 🎯 My Contributions
+
+- Set up the project task board in Notion,
+- Implemented user registration,
+- Built user address management,
+- Developed homepage (slider, advantage cards, promo section),
+- Added cart functionality (promo codes, quantity updates).
+
+---
 
 ## 🛠️ Technology Stack
 
@@ -10,57 +38,53 @@ Modern online store built with cutting-edge frontend technologies for seamless s
 - **Linting**: ESLint + Prettier
 - **Git Hooks**: Husky
 - **Styling**: SASS
-- **framework**: Uikit
+- **Framework**: Uikit
+
+---
+
+## 🚀 Deploy
+
+[E-Commerce Application](https://quoralis-team-ecommerce-application.netlify.app/)
 
 ---
 
 ## 📜 Available Scripts
 
-| Command               | Action                                           |
-| --------------------- | ------------------------------------------------ |
-| `npm run dev`         | Starts local development server                  |
-| `npm run build`       | Creates production-ready build                   |
-| `npm run test`        | Runs Vitest tests                                |
-| `npm run lint`        | Checks code for style/quality issues             |
-| `npm run format`      | Automatically fixes formatting                   |
-| `npm run prepare`     | Sets up Husky hooks (auto-runs on `npm install`) |
-| `npm run lint-staged` | Runs pre-commit checks (auto-executed)           |
+| Command | Action |
+| --- | --- |
+| `npm run dev` | Starts local development server |
+| `npm run build` | Creates production-ready build |
+| `npm run test` | Runs Vitest tests |
+| `npm run lint` | Checks code for style/quality issues |
+| `npm run format` | Automatically fixes formatting |
+| `npm run prepare` | Sets up Husky hooks (auto-runs on `npm install`) |
+| `npm run lint-staged` | Runs pre-commit checks (auto-executed) |
 
 ---
 
-## 🚀 Local Setup
+## 💻 Local Setup
 
-1. **Clone repository**
+1. Clone my fork:
+  ```bash
+  git clone https://github.com/Zorro-amarillo/eCommerce-Application.git
+  ```
 
-   ```bash
-   git clone https://github.com/Quoralis/eCommerce-Application.git
-   ```
+2. Navigate to project folder:
+  ```bash
+  cd eCommerce-Application
+  ```
 
-2. **Go to folder** `eCommerce-Application`
+3. Install dependencies:
+  ```bash
+  npm install
+  ```
 
-   ```bash
-   cd eCommerce-Application
-   ```
+4. Launch development server:
+ ```bash
+  npm run dev
+  ```
 
-3. **Install dependencies**
-
-   ```bash
-   npm install
-   ```
-
-4. **Launch development server**
-
-   ```bash
-   npm run dev
-   ```
-
-5. **Open in browser**
-
-   Visit `http://localhost:5173`
-
----
-
-## 🔍 Quality Assurance
-
-- **Pre-commit hooks** automatically validate code style
-- **Testing** ensures functionality stability
+5. Open in browser:
+```
+http://localhost:5173
+```
